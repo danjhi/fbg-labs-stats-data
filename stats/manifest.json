@@ -3,13 +3,13 @@
  "season": 2026,
  "currentWeek": 12,
  "throughWeek": 11,
- "builtAt": "2026-11-29T13:33:44Z",
- "matchupsBuiltAt": "2026-11-29T13:40:38Z",
- "postedAt": "2026-11-29T13:40:41.110Z",
+ "builtAt": "2026-11-29T16:00:14Z",
+ "matchupsBuiltAt": "2026-11-29T16:00:33Z",
+ "postedAt": "2026-11-29T16:00:35.496Z",
  "files": {
   "stats-2026.json": {
-   "bytes": 992449,
-   "sha256": "d0e4a453a2e4178404f9d82e243ee91844efc6639f8a753d15286e1d20f40ff6"
+   "bytes": 992474,
+   "sha256": "8dfe314b9ac0e1fa844d29778f00feec69da5b31bf51f4379426c83f6cde4e6d"
   },
   "stats-2025.json": {
    "bytes": 1496332,
@@ -20,16 +20,16 @@
    "sha256": "8cfd22a72638efc3050aa55e6817575b0524fe44ea0dd2a309317128f3fa2e0d"
   },
   "depth-charts.json": {
-   "bytes": 90002,
-   "sha256": "e4afba2b0d5158fd803dc3db7f62e735ec920283582e7f25daff8cba9936d297"
+   "bytes": 90143,
+   "sha256": "cb7ccb5cfde0e3dff7886fd329c4c661f9c505ef22d010fd6cc17c2a504af30b"
   },
   "sos.json": {
    "bytes": 78559,
    "sha256": "a5dcd3becd52c9a9505d95e310410e3e47e2d0a548b8be9acf4ec73317f0b7c8"
   },
   "matchups-2026.json": {
-   "bytes": 40348,
-   "sha256": "bc162d8fcc36cdd58cffe0e55e8eefc0bca55bf02bc26671b73052151f82833b"
+   "bytes": 40333,
+   "sha256": "064342cf2140068cd68a3c2866758554b04118453bfd9754d2aa7a78bfda1cb4"
   }
  }
 }
